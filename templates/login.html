@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5fb">
+  <title>Login — SAKHI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="auth-page">
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-logo"><span class="brand-mark">s</span><span class="brand-name">sakhi<span class="brand-dot">.</span></span></div>
+        <h1>Welcome back</h1>
+        <p>Sign in to your SAKHI workspace</p>
+      </div>
+      
+      <form class="auth-form" id="login-form">
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="password-input">
+            <input type="password" id="password" name="password" required placeholder="••••••••" autocomplete="current-password">
+            <button type="button" class="password-toggle" id="toggle-password" aria-label="Show password">
+              <i data-lucide="eye"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div id="login-error" class="auth-error" hidden></div>
+        
+        <button type="submit" class="auth-button" id="login-button">
+          <span>Sign In</span>
+          <span class="button-loader" hidden><span class="spinner"></span></span>
+        </button>
+      </form>
+      
+      <div class="auth-footer">
+        <p>Don't have an account? <a href="/signup">Sign Up</a></p>
+      </div>
+    </div>
+    
+    <div class="auth-decoration">
+      <div class="auth-pattern"></div>
+      <div class="auth-quote">
+        <p>"Your business, beautifully in balance"</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="{{ url_for('static', filename='auth.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5fb">
+  <title>SAKHI — Business, beautifully in balance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">s</span><span class="brand-name">sakhi<span class="brand-dot">.</span><small>YOUR BUSINESS, BLOOMING</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></button>
+        <button class="nav-item nav-highlight" data-page="talk"><i data-lucide="audio-lines"></i><span>Talk to SAKHI</span><span class="nav-live"></span></button>
+        <div class="nav-divider"></div>
+        <button class="nav-item" data-page="analytics"><i data-lucide="chart-no-axes-combined"></i><span>Business Analytics</span></button>
+        <button class="nav-item" data-page="transactions"><i data-lucide="arrow-left-right"></i><span>Income &amp; Expenses</span></button>
+        <button class="nav-item" data-page="inventory"><i data-lucide="package"></i><span>Inventory</span></button>
+        <button class="nav-item" data-page="pricing"><i data-lucide="badge-indian-rupee"></i><span>Smart Pricing</span></button>
+        <button class="nav-item" data-page="customers"><i data-lucide="users-round"></i><span>Customers</span></button>
+        <button class="nav-item" data-page="store"><i data-lucide="store"></i><span>My Digital Store</span></button>
+        <div class="nav-divider"></div>
+        <button class="nav-item" data-page="schemes"><i data-lucide="landmark"></i><span>Schemes &amp; Finance</span></button>
+        <button class="nav-item" data-page="community"><i data-lucide="heart-handshake"></i><span>Community</span></button>
+        <button class="nav-item" data-page="learn"><i data-lucide="sprout"></i><span>Learn &amp; Grow</span></button>
+        <button class="nav-item" data-page="reports"><i data-lucide="file-chart-column"></i><span>Reports</span></button>
+        <button class="nav-item" data-page="settings"><i data-lucide="settings-2"></i><span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-spark">✳</span><strong>A little help goes a long way</strong><p>Your SAKHI is always here when you need her.</p><button data-page="talk">Talk to your SAKHI <i data-lucide="arrow-up-right"></i></button></div>
+        <button class="profile-mini" data-page="settings"><span class="avatar avatar-purple">S</span><span class="profile-text"><strong id="sidebar-owner">Business owner</strong><small>Business owner</small></span><i data-lucide="chevron-down"></i></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-button" aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <div class="breadcrumb"><span>Workspace</span><i data-lucide="chevron-right"></i><strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions"><span class="today-label" id="today-label"></span><label class="sr-only" for="language-selector">Website language</label><select class="select-control language-selector" id="language-selector" hidden aria-label="Website language"><option value="English">English</option><option value="Kannada">ಕನ್ನಡ · Kannada</option><option value="Hindi">हिन्दी · Hindi</option><option value="Tamil">தமிழ் · Tamil</option><option value="Telugu">తెలుగు · Telugu</option><option value="Malayalam">മലയാളം · Malayalam</option></select><button class="icon-button notification-button" aria-label="Notifications" data-page="inventory"><i data-lucide="bell"></i><span></span></button><button class="top-avatar" data-page="settings">S</button></div>
+      </header>
+      <div class="page-content" id="page-content"><div class="loading-state"><span class="spinner"></span>Getting your workspace ready…</div></div>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal-card" id="modal-card" role="dialog" aria-modal="true"></section></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
