@@ -1,4 +1,4 @@
-# SAKHI
+# SAKHI-Voice Assistant
 
 Voice-first business intelligence for women-led micro-enterprises. SAKHI uses Flask, SQLite, Sarvam Chat Completions, browser speech APIs and Chart.js. Financial answers and dashboard metrics are calculated from records stored in the database; no demo business records are generated.
 
